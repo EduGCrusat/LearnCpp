@@ -1,0 +1,31 @@
+=== Operating System ===
+PRETTY_NAME="Ubuntu 22.04.5 LTS"
+x86_64
+
+=== Compilers ===
+gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0
+g++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0
+
+=== Binutils ===
+GNU assembler (GNU Binutils for Ubuntu) 2.38
+GNU ld (GNU Binutils for Ubuntu) 2.38
+
+=== Standard Library ===
+libstdc++6:amd64	12.3.0-1ubuntu1~22.04.3
+#define __GLIBCXX__ 20230528
+#define _GLIBCXX_RELEASE 11
+
+=== Debugger ===
+GNU gdb (Ubuntu 12.1-0ubuntu1~22.04.2) 12.1
+
+=== C++ Standard ===
+#define __cplusplus 202002L
+
+=== Version Control ===
+git version 2.34.1
+
+=== Editor ===
+1.104.0
+
+=== C/C++ Extension ===
+ms-vscode.cpptools@1.27.7
