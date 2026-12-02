@@ -9,7 +9,11 @@
                 "-std=c++20",
                 "-Wall",
                 "-Wextra",
+                "-Wconversion",
+                "-Wsign-conversion",
                 "-Wpedantic",
+                "-Werror",
+                "-pedantic-errors",
                 "-g",
                 "-O0",
                 "${file}",
@@ -19,11 +23,23 @@
             "options": {
                 "cwd": "${fileDirname}"
             },
-            "problemMatcher": ["$gcc"],
+            "problemMatcher": [
+                "$gcc"
+            ],
             "group": {
                 "kind": "build",
                 "isDefault": true
             }
+        },
+        {
+            "label": "Run C++20",
+            "type": "process",
+            "command": "${fileDirname}/${fileBasenameNoExtension}",
+            "options": {
+                "cwd": "${fileDirname}"
+            },
+            "dependsOn": "Build C++20",
+            "problemMatcher": []
         }
     ]
 }

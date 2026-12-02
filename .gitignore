@@ -1,0 +1,20 @@
+# Compiled executables
+**/main
+*.exe
+*.out
+
+# Object files
+*.o
+*.obj
+
+# Libraries
+*.a
+*.so
+
+# Build directories
+build/
+cmake-build-*/
+
+# Temporary files
+*.tmp
+*.swp
